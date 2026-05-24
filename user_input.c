@@ -2,7 +2,7 @@
 
 /*
 Description: program with user input
-Name: 
+Name: Bett Chepngeno
 Reg NO: BCS-03-0065/2026
 Date; 22/05/2026
 Version 1
